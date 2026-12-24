@@ -10,6 +10,7 @@ Btw if you want to use still discord.py or pycord, just created venv:
 python -m venv self
 cd "File Location where you created venv"/self/scripts
 activate
+pip install discord.py-self
 ```
 
 Thats all, if you setup all correctly script should look like this:
